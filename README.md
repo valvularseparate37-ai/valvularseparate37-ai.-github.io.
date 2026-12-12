@@ -1,3 +1,5 @@
 # valvularseparate37-ai
 
-صفحة GitHub الشخصية للمستودع. افتح `index.html` أو فعّل GitHub Pages من إعدادات المستودع لخدمة الصفحة من الفرع `main`.
+صفحة GitHub الشخصية للمستودع.
+
+يمكن معاينة الصفحة من خلال فتح `index.html` مباشرة أو تفعيل GitHub Pages من الفرع `main`.
